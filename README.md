@@ -1,5 +1,8 @@
 # CanopyCool — Urban Micro-Climate & Native Planting Simulator
 
+- **Live Demo:** [https://canopycool-three.vercel.app](https://canopycool-three.vercel.app)
+- **GitHub Repository:** [https://github.com/Safin313-REBORN/CanopyCool](https://github.com/Safin313-REBORN/CanopyCool)
+
 Built for **CrackleHacks 2026**, CanopyCool is a precision GIS & civic-tech observatory that lets urban planners, schools, and residents draw any planting zone, fetch live local weather and plant biodiversity records, and simulate 1–5 year cooling, stormwater, and carbon impact with zero fake data.
 
 Follows [DESIGN_SPEC.md](./DESIGN_SPEC.md) strictly: daylight high-contrast palette, `Inter` + `JetBrains Mono` tabular numerals, `lucide-react` stroke icons only, zero landing-page clutter, and zero fabricated climate metrics.
