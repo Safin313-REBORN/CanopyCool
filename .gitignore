@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment & secrets
+.env*
+*.local
+
+# Testing & coverage
+coverage/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.log
