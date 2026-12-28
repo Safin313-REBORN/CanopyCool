@@ -122,26 +122,26 @@ export const MethodologyModal: React.FC<MethodologyModalProps> = ({
         </div>
 
         <div className="pane-scroll overflow-y-auto p-5">
-          <div className="overflow-hidden rounded-md border border-slate-200">
-            <table className="w-full border-collapse text-left text-xs">
+          <div className="overflow-x-auto rounded-md border border-slate-200">
+            <table className="w-full table-fixed border-collapse text-left text-xs">
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold uppercase tracking-wider text-slate-600">
-                  <th className="w-44 px-3.5 py-2.5">Component &amp; Source</th>
-                  <th className="px-3.5 py-2.5">Model Basis &amp; Exact Formula</th>
+                  <th className="w-[30%] px-3.5 py-2.5 sm:w-48">Component &amp; Source</th>
+                  <th className="w-[70%] px-3.5 py-2.5 sm:w-auto">Model Basis &amp; Exact Formula</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-200">
                 {rows.map((row) => (
                   <tr key={row.category} className="align-top">
-                    <td className="px-3.5 py-3">
+                    <td className="break-words px-3.5 py-3">
                       <div className="font-semibold text-slate-900">{row.category}</div>
                       <div className="mt-0.5 text-[11px] text-slate-500">{row.source}</div>
                     </td>
-                    <td className="px-3.5 py-3">
-                      <code className="block break-words rounded border border-slate-200 bg-slate-50 px-2 py-1 font-mono text-[11px] text-[#14532D]">
+                    <td className="min-w-0 px-3.5 py-3">
+                      <code className="block break-all rounded border border-slate-200 bg-slate-50 px-2 py-1 font-mono text-[11px] text-[#14532D]">
                         {row.formula}
                       </code>
-                      <p className="mt-1.5 leading-relaxed text-slate-600">{row.detail}</p>
+                      <p className="mt-1.5 break-words leading-relaxed text-slate-600">{row.detail}</p>
                     </td>
                   </tr>
                 ))}
