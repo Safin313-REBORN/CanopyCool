@@ -2,6 +2,7 @@
 
 - **Live Demo:** [https://canopycool-three.vercel.app](https://canopycool-three.vercel.app)
 - **GitHub Repository:** [https://github.com/Safin313-REBORN/CanopyCool](https://github.com/Safin313-REBORN/CanopyCool)
+- **Demo Video (2:40, 1080p60):** [Watch / Download MP4 (GitHub Release)](https://github.com/Safin313-REBORN/CanopyCool/releases/download/v1.0.0-demo/canopycool-demo-final.mp4) · [Release Page & Captions](https://github.com/Safin313-REBORN/CanopyCool/releases/tag/v1.0.0-demo)
 
 Built for **CrackleHacks 2026**, CanopyCool is a precision GIS & civic-tech observatory that lets urban planners, schools, and residents draw any planting zone, fetch live local weather and plant biodiversity records, and simulate 1–5 year cooling, stormwater, and carbon impact with zero fake data.
 
@@ -80,3 +81,4 @@ src/
 - **Satellite Imagery:** Esri World Imagery.
 - **Cooling Benchmarks:** U.S. EPA *Urban Heat Island Compendium* (shaded surface drops of 11–25 °C; mature grove air cooling of 2–5 °C).
 - **Stormwater & Carbon Benchmarks:** i-Tree Eco / CITYgreen urban forestry models.
+- **Demo Video Music:** *"Inspiring Ambient Motivation"* by Soundrider/Dope ([Jamendo Track 1670558](https://www.jamendo.com/track/1670558)) — licensed under **CC BY 3.0**; UI/transition SFX from Pixabay (Pixabay Content License).

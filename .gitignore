@@ -18,3 +18,7 @@ Thumbs.db
 
 # Vercel local link
 .vercel/
+.vercel
+
+# Local demo video artifacts
+video/
