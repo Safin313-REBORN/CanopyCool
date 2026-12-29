@@ -1,8 +1,11 @@
 # CanopyCool — Urban Micro-Climate & Native Planting Simulator
 
+![CanopyCool — Urban Micro-Climate & Native Planting Simulator](./docs/images/01-cover.png)
+
 - **Live Demo:** [https://canopycool-three.vercel.app](https://canopycool-three.vercel.app)
 - **GitHub Repository:** [https://github.com/Safin313-REBORN/CanopyCool](https://github.com/Safin313-REBORN/CanopyCool)
 - **Demo Video (2:40, 1080p60):** [Watch / Download MP4 (GitHub Release)](https://github.com/Safin313-REBORN/CanopyCool/releases/download/v1.0.0-demo/canopycool-demo-final.mp4) · [Release Page & Captions](https://github.com/Safin313-REBORN/CanopyCool/releases/tag/v1.0.0-demo)
+- **Pitch Deck (.pptx):** [View in Repo (`docs/CanopyCool-Pitch-Deck.pptx`)](./docs/CanopyCool-Pitch-Deck.pptx) · [Direct Download (GitHub Release)](https://github.com/Safin313-REBORN/CanopyCool/releases/download/v1.0.0-demo/CanopyCool-Pitch-Deck.pptx)
 
 Built for **CrackleHacks 2026**, CanopyCool is a precision GIS & civic-tech observatory that lets urban planners, schools, and residents draw any planting zone, fetch live local weather and plant biodiversity records, and simulate 1–5 year cooling, stormwater, and carbon impact with zero fake data.
 
@@ -70,6 +73,20 @@ src/
 - **Carbon Uptake (kg CO₂/yr):** `21` (tree), `6` (shrub), `3` (vine) × `plantCount × m(year)`.
 - **Structural Safety Rule:** Selecting `Rooftop` or `Balcony` strictly excludes all species with `rootSafe: false`.
 - **Honest Verification Badges:** Species observed inside the live GBIF `±0.25°` bounding box receive `GBIF Regional Match`. When fewer than 3 regional GBIF matches exist, remaining slots are filtered by the live Open-Meteo temperature band and explicitly labeled `Climate-Zone Match`.
+
+---
+
+## Presentation Slides & Visual Overview
+
+| Overview | Architecture & Data Flow |
+| --- | --- |
+| ![Overview](./docs/images/02-overview.png) | ![Architecture](./docs/images/03-architecture.png) |
+
+| Verified Live Simulations | Transparent Methodology |
+| --- | --- |
+| ![Live Simulations](./docs/images/04-live-simulations.png) | ![Methodology](./docs/images/05-methodology.png) |
+
+![Build & Security Scorecard](./docs/images/06-scorecard.png)
 
 ---
 
